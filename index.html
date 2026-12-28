@@ -480,6 +480,8 @@ table .num{font-variant-numeric:tabular-nums;white-space:nowrap}
   }
 }
 
+
+@media (max-width: 760px) { .c4-timeline-grid { grid-template-columns: 1fr !important; } }
 </style>
 <style>.track-list li:nth-child(4) .story-thumb img{object-fit:contain;background:#fff}</style><style>.strength-icon,.card-icon{display:none!important}</style><style>.strength-card svg,.core-card svg{display:none!important}</style><style>#strengths svg{display:none!important}</style><style>@media screen{#story .track-list li:not(:nth-child(4)){background:#fff}}</style><style>#cases .idx p{margin-bottom:18px}#cases .idx .kpi{margin-top:auto!important;padding-top:12px}</style><style>#cases .idx .kpi{display:none!important}</style><style>/* case-card-nav */#case-01,#case-02,#case-03,#case-04{scroll-margin-top:4px}</style>
 <style id="case-brief-style">
@@ -1730,25 +1732,31 @@ img {
       <details class="imp">
         <summary><span class="sum">① 전사 콘텐츠 등록과 종료 및 교체</span></summary>
         <div class="detail-body">
-          <p>여러 서비스가 공통으로 사용하는 이북과 오디오북, EPUB, 음원, 영상 콘텐츠를 CMS에서 등록부터 종료까지 관리했습니다.</p>
-          <h4 class="sub-dot">등록과 오픈</h4>
-          <p>요청 부서에서 전달받은 신규 전집 출시나 서평단 모집 등의 기획성 배너 등록과 미리보기 세트 연동 운영도 함께 담당했습니다.</p>
-          <ul class="steps">
-            <li><b>01</b>신규 오픈 요청 접수 및 자재코드 발급 요청</li>
-            <li><b>02</b>CMS 정책 생성 및 일괄 업로드</li>
-            <li><b>03</b>콘텐츠 매핑 및 파일 등록(개발지원팀 협업)</li>
-            <li><b>04</b>검증 환경 오픈 및 사전 검수</li>
-            <li><b>05</b>실서비스 오픈 및 노출 확인</li>
-          </ul>
-          <h4 class="sub-dot" style="margin-top:20px">계약 만료 종료와 교체</h4>
-          <p>계약 만료 목록과 콘텐츠 정보를 대조해 영향 범위를 파악하고 관련 파일(이미지, EPUB, PDF)을 수정해 다시 검증했습니다. 검증 환경과 실서비스 환경의 종료 처리가 달라 실제 노출 여부까지 별도로 확인했습니다.</p>
-          <ul class="steps">
-            <li><b>01</b>종료 목록 확인(개발지원팀 공유)</li>
-            <li><b>02</b>세트 상품 구성과 가격 및 정책 수정</li>
-            <li><b>03</b>연결 서비스 영향 범위 대조와 라이브러리 반영</li>
-            <li><b>04</b>검증 환경 재검증 및 실서비스 반영 확인</li>
-            <li><b>05</b>풀메타 목록 갱신과 매월 초 전사 공유(③번 연계)</li>
-          </ul>
+          <p style="margin-bottom:14px">여러 서비스가 공통으로 사용하는 이북과 오디오북, EPUB, 음원, 영상 콘텐츠를 CMS에서 등록부터 종료까지 관리했습니다.</p>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px" class="c4-timeline-grid">
+            <div style="background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:16px 18px">
+              <h4 style="margin:0 0 6px;font-size:14px;font-weight:800;color:#12354b">등록과 오픈</h4>
+              <p style="margin:0 0 12px;font-size:12.5px;line-height:1.5;color:#64748b">요청 부서에서 전달받은 신규 전집 출시나 서평단 모집 등의 기획성 배너 등록과 미리보기 세트 연동 운영도 함께 담당했습니다.</p>
+              <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;border-top:1px solid #e2e8f0">
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">01</b><span>신규 오픈 요청 접수 및 자재코드 발급 요청</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">02</b><span>CMS 정책 생성 및 일괄 업로드</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">03</b><span>콘텐츠 매핑 및 파일 등록(개발지원팀 담당)</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">04</b><span>검증 환경 오픈 및 노출 확인(사전 검수: 개발지원팀)</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0 2px;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">05</b><span>실서비스 오픈 및 노출 확인</span></li>
+              </ol>
+            </div>
+            <div style="background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:16px 18px">
+              <h4 style="margin:0 0 6px;font-size:14px;font-weight:800;color:#12354b">계약 만료 종료와 교체</h4>
+              <p style="margin:0 0 12px;font-size:12.5px;line-height:1.5;color:#64748b">연결된 파일(이미지, EPUB, PDF)을 수정해 다시 확인했습니다. 검증 환경과 실서비스 환경의 종료 처리 방식이 달라 실제 노출 여부도 따로 확인했습니다.</p>
+              <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;border-top:1px solid #e2e8f0">
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">01</b><span>종료 목록 확인(개발지원팀 공유)</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">02</b><span>담당 부서와 교체 대상 확인 후 콘텐츠 교체</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">03</b><span>세트 상품 구성과 가격 및 정책 수정</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f7;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">04</b><span>검증 환경 재검증 및 실서비스 반영 확인</span></li>
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:8px 0 2px;font-size:13px;line-height:1.45;color:#334155;align-items:baseline"><b style="color:#0d6f96;font-size:11.5px;font-weight:800">05</b><span>풀메타 목록 갱신과 매월 초 전사 공유(③번 연계)</span></li>
+              </ol>
+            </div>
+          </div>
         </div>
       </details>
 
